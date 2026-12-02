@@ -273,7 +273,7 @@ nav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;st
   --tg-owe:#E8B45C;--tg-paid:#5FD3A6;--tg-have:#7FD8E4;--tg-wait:#9DB8C2}
 .receipt{color:var(--rc-ink);position:relative;isolation:isolate;overflow:hidden}
 .receipt.paper.cream{background:#FFF7E6;--rc-ink:#33261C;--rc-mut:#5A4B3A;--rc-line:#E3D5AE;--rc-acc:#9A5416;--rc-owe:#8F5E14}
-.rc-mark{position:absolute;left:50%;top:54%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;
+.rc-mark{position:absolute;left:50%;top:38%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;
   background-size:cover;opacity:.11;pointer-events:none}
 .receipt:not(.cream) .rc-mark{mix-blend-mode:multiply}
 .rc-brand{display:flex;align-items:center;justify-content:center;gap:14px}
@@ -1980,7 +1980,7 @@ async function buildPNGPages(){
     if(PH.logoMark!==false&&logoImg){
       const ms=Math.min(W*0.84,H*0.8);
       ctx.save(); ctx.globalAlpha=.11; if(!CREAM) ctx.globalCompositeOperation='multiply';
-      ctx.drawImage(logoImg,(W-ms)/2,H*0.54-ms/2,ms,ms); ctx.restore();
+      ctx.drawImage(logoImg,(W-ms)/2,H*0.38-ms/2,ms,ms); ctx.restore();
     }
     let y=drawHead(ctx,P,true,pi+1,pages.length);
     y=drawCols(ctx,y,true);
